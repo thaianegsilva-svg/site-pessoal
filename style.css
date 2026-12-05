@@ -6,3 +6,26 @@
 @media(max-width:390px){.header-contact{display:none}.hero-art{height:380px}.card-front{top:142px}.sticker{width:100px;height:100px;right:18px}.art-spark{font-size:65px}.project-grid{grid-template-columns:1fr}.project-image img{aspect-ratio:1.4}.project-meta{display:flex}.project-meta>span{font-size:8px}.hero-location{display:none}.contact-circle{width:54px;height:54px;font-size:35px}.contact-bottom{flex-direction:column}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 .career-note{font-size:11px;line-height:1.7;margin:20px 0 8px;padding:12px 0;border-top:1px solid color-mix(in srgb,var(--swamp) 65%,var(--paper));border-bottom:1px solid color-mix(in srgb,var(--swamp) 65%,var(--paper))}
+
+/* Featured Origo case. The portfolio palette remains unchanged. */
+.origo-feature{display:grid;grid-template-columns:1.15fr 1fr;gap:0;margin-bottom:54px;border:1px solid var(--line);border-radius:4px;overflow:hidden;scroll-margin-top:25px}
+.origo-visual{position:relative;display:flex;min-height:530px;background:var(--ink);overflow:hidden}
+.origo-visual>img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.origo-visual:hover>img{transform:scale(1.025)}
+.origo-badge{position:absolute;left:23px;top:23px;right:23px;color:var(--paper);font-size:9px;letter-spacing:1.3px;display:flex;justify-content:space-between;align-items:center}
+.origo-badge>span{font-size:25px}
+.origo-copy{padding:45px 36px;background:color-mix(in srgb,var(--swamp) 18%,var(--paper))}
+.origo-copy>.eyebrow{font-size:8px;letter-spacing:1.1px}
+.origo-copy h3{font-size:65px;letter-spacing:-4px;line-height:1;margin:26px 0 23px}
+.origo-copy h3>.serif{display:block;font-size:37px;letter-spacing:-1.8px;line-height:1.08;margin-top:16px}
+.origo-copy>p{font-size:13px;line-height:1.85;color:#62665a}
+.origo-scope{margin:25px 0;display:grid;gap:11px}
+.origo-scope>div{display:grid;grid-template-columns:96px 1fr;gap:8px;font-size:10px;line-height:1.6}
+.origo-scope dt{font-weight:600}.origo-scope dd{margin:0;color:#62665a}
+.origo-presentation{grid-column:1/-1;border-top:1px solid var(--line);background:var(--paper)}
+.origo-presentation>summary{padding:20px 26px;font-size:12px;gap:20px}
+.origo-presentation>summary>span{margin-left:auto;font-size:23px;line-height:1}
+.origo-presentation[open]>summary>span{transform:rotate(45deg)}
+.origo-presentation>img{width:100%;height:auto}.origo-presentation>.text-link{margin:24px 26px}
+@media(max-width:1050px){.origo-feature{grid-template-columns:1fr 1fr}.origo-copy{padding:34px 26px}.origo-copy h3{font-size:58px}.origo-copy h3>.serif{font-size:33px}.origo-visual{min-height:560px}.origo-scope>div{grid-template-columns:1fr;gap:0}}
+@media(max-width:760px){.origo-feature{grid-template-columns:1fr;margin-bottom:35px}.origo-visual{min-height:0;aspect-ratio:1.28}.origo-visual>img{height:auto;aspect-ratio:1.28}.origo-copy{padding:32px 25px}.origo-copy h3{font-size:62px;margin-top:22px}.origo-copy h3>.serif{font-size:37px}.origo-scope>div{grid-template-columns:90px 1fr;gap:8px}.origo-presentation>summary{font-size:11px;padding:18px 20px}.origo-badge{left:18px;top:15px;right:18px}}

@@ -17,6 +17,12 @@ O workflow `.github/workflows/pages.yml` publica os arquivos estáticos em cada 
 - Filtros e menu: `script.js`.
 - Imagens locais: `assets/`.
 
+## Seleção de projetos
+
+Atualizada em 5 de dezembro de 2026 com os nove projetos públicos do Behance. **[ORIGO — Brand Identity & Packaging Design](https://www.behance.net/gallery/259492061/ORIGO-Brand-Identity-Packaging-Design)** recebe destaque na abertura e antes da grade, com conceito, escopo e apresentação original expansível. A identidade visual do site mantém a paleta Pantone definida.
+
+Demais projetos: Médico Celebridade Cast, CRMGOLD, Identidade Visual, Anúncios — Evento Presencial (Marketing Médico), Anúncios Workshop Online, Social Media — Escola de Inglês, Social Media — Dentista e Social Media | Estética. A grade acompanha essa ordem no perfil público; Origo participa do filtro de identidade visual. Cafés e HighMed deixaram de aparecer na seleção pública e foram retirados da grade do site.
+
 O e-mail fornecido para localizar o LinkedIn não é divulgado no site. Não há formulário, coleta de dados ou rastreamento.
 
 ## Paleta de cores
