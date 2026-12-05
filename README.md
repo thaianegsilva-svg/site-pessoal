@@ -23,6 +23,12 @@ Atualizada em 5 de dezembro de 2026 com os nove projetos públicos do Behance. *
 
 Demais projetos: Médico Celebridade Cast, CRMGOLD, Identidade Visual, Anúncios — Evento Presencial (Marketing Médico), Anúncios Workshop Online, Social Media — Escola de Inglês, Social Media — Dentista e Social Media | Estética. A grade acompanha essa ordem no perfil público; Origo participa do filtro de identidade visual. Cafés e HighMed deixaram de aparecer na seleção pública e foram retirados da grade do site.
 
+## Estrutura visual
+
+Reorganizada a partir da referência [Página de Vendas | Imobiliária, de Estella Ribeiro](https://www.behance.net/gallery/257958269/Pagina-de-Vendas-Imobiliaria), indicada pelo solicitante. Sequência: abertura fotográfica com menu sobreposto e atalhos, apresentação pessoal, mosaico de categorias, case Origo, galeria horizontal dos demais projetos, serviços, trajetória, contato e rodapé em colunas. O conteúdo, as imagens dos projetos e a paleta Pantone pertencem ao portfólio da Thaiane; as imagens imobiliárias da referência não integram o site.
+
+Os atalhos do mosaico acionam filtros de projetos; a galeria oferece setas, rolagem e navegação por teclado. O contato direciona aos perfis reais de LinkedIn e Behance, sem formulário sem integração.
+
 O e-mail fornecido para localizar o LinkedIn não é divulgado no site. Não há formulário, coleta de dados ou rastreamento.
 
 ## Paleta de cores

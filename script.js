@@ -5,10 +5,28 @@ filterButtons.forEach(button => button.addEventListener('click', () => {
   let count = 0;
   projects.forEach(project => { project.hidden = button.dataset.filter !== 'all' && project.dataset.category !== button.dataset.filter; if (!project.hidden) count++; });
   document.querySelector('.filter-status').textContent = `${count} projetos exibidos`;
+  document.getElementById('galeria')?.scrollTo({ left: 0, behavior: 'instant' });
+  updateGalleryControls();
 }));
 document.querySelectorAll('a[href="#origo"]').forEach(link => link.addEventListener('click', () => {
   if (document.getElementById('origo')?.hidden) document.querySelector('[data-filter="all"]').click();
 }));
+document.querySelectorAll('[data-category-link]').forEach(link => link.addEventListener('click', () => {
+  document.querySelector(`[data-filter="${link.dataset.categoryLink}"]`).click();
+}));
+document.querySelectorAll('[data-gallery]').forEach(button => button.addEventListener('click', () => {
+  const gallery = document.getElementById('galeria');
+  gallery.scrollBy({ left: gallery.clientWidth * 0.85 * Number(button.dataset.gallery), behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
+}));
+function updateGalleryControls() {
+  const gallery = document.getElementById('galeria');
+  if (!gallery) return;
+  document.querySelector('[data-gallery="-1"]').disabled = gallery.scrollLeft <= 1;
+  document.querySelector('[data-gallery="1"]').disabled = gallery.scrollLeft >= gallery.scrollWidth - gallery.clientWidth - 1;
+}
+document.getElementById('galeria')?.addEventListener('scroll', updateGalleryControls, { passive: true });
+window.addEventListener('resize', updateGalleryControls);
+updateGalleryControls();
 const menuButton = document.querySelector('.menu-toggle');
 const navigation = document.querySelector('.header nav');
 menuButton.addEventListener('click', () => { const expanded = menuButton.getAttribute('aria-expanded') !== 'true'; menuButton.setAttribute('aria-expanded', String(expanded)); menuButton.setAttribute('aria-label', expanded ? 'Fechar menu' : 'Abrir menu'); navigation.classList.toggle('is-open', expanded); });
