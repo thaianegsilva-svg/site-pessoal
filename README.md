@@ -19,11 +19,13 @@ O workflow `.github/workflows/pages.yml` publica os arquivos estáticos em cada 
 
 ## Seleção de projetos
 
-Conferida em 7 de dezembro de 2026 com os nove projetos públicos do Behance. **[ORIGO — Brand Identity & Packaging Design](https://www.behance.net/gallery/259492061/ORIGO-Brand-Identity-Packaging-Design)** recebe destaque na abertura e antes da grade, com conceito, escopo e apresentação original expansível. A apresentação foi sincronizada com a nova publicação, incluindo as cores secundárias Oliva, Pistache e Carvão. A identidade visual do site mantém a paleta Pantone definida.
+Conferida em 8 de dezembro de 2026 com os dez projetos públicos do Behance. **[ORIGO — Brand Identity & Packaging Design](https://www.behance.net/gallery/259492061/ORIGO-Brand-Identity-Packaging-Design)** recebe destaque na abertura e antes da grade, com conceito, escopo e apresentação original expansível. A apresentação foi sincronizada com a nova publicação, incluindo as cores secundárias Oliva, Pistache e Carvão. A identidade visual do site mantém a paleta Pantone definida.
 
 Imagem original do case sincronizado: https://mir-s3-cdn-cf.behance.net/project_modules/fs_webp/769db0259492061.6b16f776c5476.png. O arquivo usa um nome versionado para evitar a exibição da apresentação anterior pelo cache do navegador.
 
-Demais projetos: Médico Celebridade Cast, CRMGOLD, Identidade Visual, Anúncios — Evento Presencial (Marketing Médico), Anúncios Workshop Online, Social Media — Escola de Inglês, Social Media — Dentista e Social Media | Estética. A grade acompanha essa ordem no perfil público; Origo participa do filtro de identidade visual. Cafés e HighMed deixaram de aparecer na seleção pública e foram retirados da grade do site.
+Demais projetos: Ecos do Mundo Partido, Médico Celebridade Cast, CRMGOLD, Identidade Visual, Anúncios — Evento Presencial (Marketing Médico), Anúncios Workshop Online, Social Media — Escola de Inglês, Social Media — Dentista e Social Media | Estética. A grade acompanha essa ordem no perfil público; Origo participa do filtro de identidade visual. Cafés e HighMed deixaram de aparecer na seleção pública e foram retirados da grade do site.
+
+O projeto [Ecos do Mundo Partido — Branding & Editorial Design](https://www.behance.net/gallery/259615613/Ecos-do-Mundo-Partido-Branding-Editorial-Design), publicado em 7 de dezembro de 2026, abre a galeria e ilustra a categoria editorial no mosaico. Ele aparece nos filtros de identidade visual e editorial; os totais por categoria podem se sobrepor. As contagens dos filtros e do resumo são calculadas a partir dos projetos presentes na página.
 
 ## Estrutura visual
 

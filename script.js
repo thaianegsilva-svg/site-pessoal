@@ -1,9 +1,14 @@
 const filterButtons = document.querySelectorAll('[data-filter]');
 const projects = document.querySelectorAll('.project');
+const matchesCategory = (project, category) => category === 'all' || project.dataset.category.split(' ').includes(category);
+filterButtons.forEach(button => {
+  button.querySelector('span').textContent = String([...projects].filter(project => matchesCategory(project, button.dataset.filter)).length).padStart(2, '0');
+});
+document.querySelector('[data-project-total]').textContent = String(projects.length).padStart(2, '0');
 filterButtons.forEach(button => button.addEventListener('click', () => {
   filterButtons.forEach(item => { const active = item === button; item.classList.toggle('active', active); item.setAttribute('aria-pressed', String(active)); });
   let count = 0;
-  projects.forEach(project => { project.hidden = button.dataset.filter !== 'all' && project.dataset.category !== button.dataset.filter; if (!project.hidden) count++; });
+  projects.forEach(project => { project.hidden = !matchesCategory(project, button.dataset.filter); if (!project.hidden) count++; });
   document.querySelector('.filter-status').textContent = `${count} projetos exibidos`;
   document.getElementById('galeria')?.scrollTo({ left: 0, behavior: 'instant' });
   updateGalleryControls();
